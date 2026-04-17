@@ -1,0 +1,699 @@
+{
+  "pattern_matching": {
+    "model": "Pattern Matching",
+    "accuracy": 89.58333333333334,
+    "top_3_accuracy": 89.58333333333334,
+    "mrr": 0.8958333333333335,
+    "avg_latency_ms": 233.38293532530466,
+    "correct": 43,
+    "total": 48,
+    "predictions": [
+      {
+        "problem": "severe headache",
+        "expected": "Migraine",
+        "predicted": "Migraine",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "headache",
+        "expected": "Tension Headache",
+        "predicted": "Tension Headache",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "memory problems",
+        "expected": "Alzheimers Disease",
+        "predicted": "Alzheimers Disease",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "tremor",
+        "expected": "Parkinsons Disease",
+        "predicted": "Parkinsons Disease",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "seizures",
+        "expected": "Epilepsy",
+        "predicted": "Epilepsy",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "dizziness",
+        "expected": "Vertigo",
+        "predicted": "Vertigo",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "facial drooping",
+        "expected": "Stroke",
+        "predicted": "Stroke",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "high blood pressure",
+        "expected": "Hypertension",
+        "predicted": "Hypertension",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "chest pain",
+        "expected": "Coronary Artery Disease",
+        "predicted": "Coronary Artery Disease",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "irregular heartbeat",
+        "expected": "Atrial Fibrillation",
+        "predicted": "Atrial Fibrillation",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "leg swelling",
+        "expected": "Deep Vein Thrombosis",
+        "predicted": "Deep Vein Thrombosis",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "breathing problems",
+        "expected": "Asthma",
+        "predicted": "Asthma",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "lung infection",
+        "expected": "Pneumonia",
+        "predicted": "Asthma",
+        "correct": false,
+        "confidence": "Low (Keyword Match)",
+        "rank": 0
+      },
+      {
+        "problem": "chronic cough",
+        "expected": "COPD",
+        "predicted": "COPD",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "flu symptoms",
+        "expected": "Influenza",
+        "predicted": "Influenza",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "covid symptoms",
+        "expected": "COVID-19",
+        "predicted": "Depression",
+        "correct": false,
+        "confidence": "Low (Keyword Match)",
+        "rank": 0
+      },
+      {
+        "problem": "stomach problems",
+        "expected": "Gastroenteritis",
+        "predicted": "Gastroenteritis",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "acid reflux",
+        "expected": "Acid Reflux/GERD",
+        "predicted": "Acid Reflux (GERD)",
+        "correct": false,
+        "confidence": "Low (Keyword Match)",
+        "rank": 0
+      },
+      {
+        "problem": "stomach pain",
+        "expected": "Peptic Ulcer",
+        "predicted": "Peptic Ulcer",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "bowel problems",
+        "expected": "Irritable Bowel Syndrome",
+        "predicted": "Irritable Bowel Syndrome",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "jaundice",
+        "expected": "Hepatitis B",
+        "predicted": "Hepatitis A",
+        "correct": false,
+        "confidence": "Low (Keyword Match)",
+        "rank": 0
+      },
+      {
+        "problem": "diabetes symptoms",
+        "expected": "Type 2 Diabetes",
+        "predicted": "Type 2 Diabetes",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "thyroid problems",
+        "expected": "Hypothyroidism",
+        "predicted": "Hypothyroidism",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "depression",
+        "expected": "Depression",
+        "predicted": "Depression",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "anxiety",
+        "expected": "Anxiety Disorder",
+        "predicted": "Anxiety Disorder",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "mood swings",
+        "expected": "Bipolar Disorder",
+        "predicted": "Bipolar Disorder",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "trauma symptoms",
+        "expected": "PTSD",
+        "predicted": "PTSD",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "obsessive thoughts",
+        "expected": "OCD",
+        "predicted": "OCD",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "skin rash",
+        "expected": "Eczema",
+        "predicted": "Eczema",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "skin patches",
+        "expected": "Psoriasis",
+        "predicted": "Psoriasis",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "painful rash",
+        "expected": "Shingles",
+        "predicted": "Shingles",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "acne",
+        "expected": "Acne",
+        "predicted": "Acne",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "joint pain",
+        "expected": "Osteoarthritis",
+        "predicted": "Osteoarthritis",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "joint inflammation",
+        "expected": "Rheumatoid Arthritis",
+        "predicted": "Hepatitis B",
+        "correct": false,
+        "confidence": "Low (Keyword Match)",
+        "rank": 0
+      },
+      {
+        "problem": "heel pain",
+        "expected": "Plantar Fasciitis",
+        "predicted": "Plantar Fasciitis",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "back pain",
+        "expected": "Sciatica",
+        "predicted": "Sciatica",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "hand numbness",
+        "expected": "Carpal Tunnel Syndrome",
+        "predicted": "Carpal Tunnel Syndrome",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "sore throat",
+        "expected": "Strep Throat",
+        "predicted": "Strep Throat",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "chickenpox",
+        "expected": "Chickenpox",
+        "predicted": "Chickenpox",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "measles",
+        "expected": "Measles",
+        "predicted": "Measles",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "malaria",
+        "expected": "Malaria",
+        "predicted": "Malaria",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "urinary problems",
+        "expected": "Urinary Tract Infection",
+        "predicted": "Urinary Tract Infection",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "kidney pain",
+        "expected": "Kidney Stones",
+        "predicted": "Kidney Stones",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "eye problems",
+        "expected": "Cataracts",
+        "predicted": "Cataracts",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "vision loss",
+        "expected": "Glaucoma",
+        "predicted": "Glaucoma",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "sinus problems",
+        "expected": "Sinusitis",
+        "predicted": "Sinusitis",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "ear problems",
+        "expected": "Meniere Disease",
+        "predicted": "Meniere Disease",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      },
+      {
+        "problem": "fatigue and weakness",
+        "expected": "Anemia",
+        "predicted": "Anemia",
+        "correct": true,
+        "confidence": "Low (Keyword Match)",
+        "rank": 1
+      }
+    ],
+    "detailed_metrics": {
+      "Migraine": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "Tension Headache": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "Alzheimers Disease": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "Parkinsons Disease": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "Epilepsy": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "Vertigo": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "Stroke": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "Hypertension": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "Coronary Artery Disease": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "Atrial Fibrillation": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "Deep Vein Thrombosis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "Asthma": {
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6666666666666666,
+        "support": 1
+      },
+      "Pneumonia": {
+        "precision": 0,
+        "recall": 0.0,
+        "f1": 0,
+        "support": 1
+      },
+      "COPD": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "Influenza": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "Depression": {
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6666666666666666,
+        "support": 1
+      },
+      "COVID-19": {
+        "precision": 0,
+        "recall": 0.0,
+        "f1": 0,
+        "support": 1
+      },
+      "Gastroenteritis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "Acid Reflux (GERD)": {
+        "precision": 0.0,
+        "recall": 0,
+        "f1": 0,
+        "support": 0
+      },
+      "Acid Reflux/GERD": {
+        "precision": 0,
+        "recall": 0.0,
+        "f1": 0,
+        "support": 1
+      },
+      "Peptic Ulcer": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "Irritable Bowel Syndrome": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "Hepatitis A": {
+        "precision": 0.0,
+        "recall": 0,
+        "f1": 0,
+        "support": 0
+      },
+      "Hepatitis B": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0,
+        "support": 1
+      },
+      "Type 2 Diabetes": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "Hypothyroidism": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "Anxiety Disorder": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "Bipolar Disorder": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "PTSD": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "OCD": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "Eczema": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "Psoriasis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "Shingles": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "Acne": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "Osteoarthritis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "Rheumatoid Arthritis": {
+        "precision": 0,
+        "recall": 0.0,
+        "f1": 0,
+        "support": 1
+      },
+      "Plantar Fasciitis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "Sciatica": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "Carpal Tunnel Syndrome": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "Strep Throat": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "Chickenpox": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "Measles": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "Malaria": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "Urinary Tract Infection": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "Kidney Stones": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "Cataracts": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "Glaucoma": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "Sinusitis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "Meniere Disease": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "Anemia": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      }
+    }
+  }
+}
