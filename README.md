@@ -232,29 +232,7 @@ See [FINE_TUNING_GUIDE.md](backend/FINE_TUNING_GUIDE.md) for details.
 - Do not use for emergency situations
 - Results should be verified by medical experts
 
----
 
-## 🤝 Contributing
-
-This is a 4th-year university project. Contributions, suggestions, and feedback are welcome!
-
----
-
-## 📄 License
-
-This project is for educational purposes.
-
----
-
-## 👨‍💻 Author
-
-**Your Name**
-- University: [Your University]
-- Program: [Your Program]
-- Year: 4th Year
-- Project: AI Healthcare Assistant
-
----
 
 ## 🙏 Acknowledgments
 
@@ -266,29 +244,3 @@ This project is for educational purposes.
 
 ---
 
-## 📈 Project Highlights
-
-✨ **What Makes This Project Special:**
-
-1. **Multi-modal AI** - Combines NLP and Computer Vision
-2. **Production-Ready** - Full testing, evaluation, metrics
-3. **Scalable Architecture** - Modular, well-documented
-4. **Real AI/ML** - Not just rule-based, actual deep learning
-5. **Comprehensive** - 100 diseases, 50+ tests, multiple models
-6. **Research Component** - Fine-tuning, evaluation, comparison
-
-**Perfect for a 4th-year project!** 🎓🚀
-
----
-
-## 📞 Support
-
-For questions or issues:
-1. Check the documentation guides
-2. Review the API docs at `/docs`
-3. Run tests to verify setup
-4. Check logs for errors
-
----
-
-**Built with ❤️ using AI and Deep Learning**
